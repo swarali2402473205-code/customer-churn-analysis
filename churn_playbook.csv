@@ -1,0 +1,4 @@
+Risk Level,Profile,Action,Priority
+High Risk,"New customer, month-to-month, high charges",Immediate retention call + discount offer,Urgent
+Medium Risk,"Older customer, month-to-month, high charges",Offer annual contract upgrade with incentive,Medium
+Low Risk,Long tenure or annual contract,Regular engagement + loyalty rewards,Low
